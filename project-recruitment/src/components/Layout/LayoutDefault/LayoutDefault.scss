@@ -1,0 +1,49 @@
+.layout-default {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+
+    &__header {
+        background: #f1f1f1;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    &__logo {
+        color: #1c62c6;
+        font-size: 25px;
+        font-weight: bold;
+        margin-left: 100px ;
+    }
+    &__account  {
+         ul{
+            display: flex;
+            list-style: none;
+            margin-right: 100px;            
+            li{
+                text-decoration: none;
+                margin-left: 30px;
+            }
+        }
+    }
+
+    &__main {
+        align-items: center;
+        justify-content: center;
+        padding: 30px 20px;
+    }
+
+    &__footer {
+        width: 100%;
+        padding: 10px 15px;
+        bottom: 0;
+        position: sticky;
+        font-size: 20px;
+        font-weight: 600;
+        color: white;
+        background-color: orange;
+        text-align: center;
+        margin-top: auto;
+    }
+}

@@ -1,0 +1,338 @@
+{
+  "companies": [
+    {
+      "id": "company_001",
+      "companyName": "Công ty TNHH Công nghệ FPT Software",
+      "phone": "024-7300-8866",
+      "email": "hr@fpt-software.com",
+      "password": "fpt@2024",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.fpt_token",
+      "address": "Keangnam Landmark 72, E6 Phạm Hùng, Cầu Giấy, Hà Nội",
+      "workingTime": "8:00 - 17:30, Thứ 2 - Thứ 6",
+      "website": "https://www.fpt-software.com",
+      "quantityPeople": 45000,
+      "description": "Công ty phần mềm hàng đầu Việt Nam\nCông ty này đã đầu tư cho Chelsea đội bóng tôi yêu",
+      "detail": "FPT Software là công ty công nghệ thông tin hàng đầu Việt Nam với hơn 45,000 nhân viên trên toàn cầu, chuyên cung cấp các dịch vụ phát triển phần mềm, giải pháp số và dịch vụ công nghệ cho khách hàng quốc tế."
+    },
+    {
+      "id": "company_002",
+      "companyName": "Tập đoàn Vingroup",
+      "phone": "028-3622-8888",
+      "email": "tuyendung@vingroup.net",
+      "password": "vingroup@2024",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.vingroup_token",
+      "address": "Số 7 Bằng Lăng 1, Khu đô thị Vinhomes Riverside, Long Biên, Hà Nội",
+      "workingTime": "8:30 - 17:30, Thứ 2 - Thứ 6",
+      "website": "https://www.vingroup.net",
+      "quantityPeople": 120000,
+      "description": "Tập đoàn kinh tế tư nhân đa ngành lớn nhất Việt Nam",
+      "detail": "Vingroup là tập đoàn kinh tế tư nhân đa ngành hàng đầu châu Á, hoạt động trong các lĩnh vực Bất động sản, Du lịch nghỉ dưỡng, Bán lẻ, Giáo dục, Y tế, Nông nghiệp công nghệ cao và Công nghiệp với hơn 120,000 nhân viên."
+    },
+    {
+      "id": "company_003",
+      "companyName": "Ngân hàng TMCP Á Châu (ACB)",
+      "phone": "0236-3838-999",
+      "email": "recruitment@acb.com.vn",
+      "password": "acb@2024",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.acb_token",
+      "address": "442 Nguyễn Thị Minh Khai, Phường 5, Quận 3, TP.HCM",
+      "workingTime": "8:00 - 17:00, Thứ 2 - Thứ 6",
+      "website": "https://www.acb.com.vn",
+      "quantityPeople": 18000,
+      "description": "Ngân hàng thương mại cổ phần hàng đầu Việt Nam",
+      "detail": "ACB là một trong những ngân hàng thương mại cổ phần hàng đầu Việt Nam với mạng lưới hơn 500 điểm giao dịch trên toàn quốc, phục vụ hơn 9 triệu khách hàng và có đội ngũ hơn 18,000 cán bộ nhân viên."
+    }
+  ],
+  "city": [
+    {
+      "key": "hanoi",
+      "value": "Hà Nội",
+      "id": "e512"
+    },
+    {
+      "key": "danang",
+      "value": "Đà Nẵng",
+      "id": "6ee9"
+    },
+    {
+      "key": "hcmc",
+      "value": "Thành phố Hồ Chí Minh",
+      "id": "4bf8"
+    }
+  ],
+  "tags": [
+    {
+      "key": "javascript",
+      "value": "JavaScript",
+      "id": "f9b5"
+    },
+    {
+      "key": "java",
+      "value": "Java",
+      "id": "f88c"
+    },
+    {
+      "key": "python",
+      "value": "Python",
+      "id": "58ac"
+    },
+    {
+      "key": "nodejs",
+      "value": "Node.js",
+      "id": "8426"
+    },
+    {
+      "key": "reactjs",
+      "value": "React.js",
+      "id": "bed6"
+    },
+    {
+      "key": "angular",
+      "value": "Angular",
+      "id": "3307"
+    },
+    {
+      "key": "dotnet",
+      "value": ".NET",
+      "id": "dc1b"
+    },
+    {
+      "key": "php",
+      "value": "PHP",
+      "id": "ddfd"
+    },
+    {
+      "key": "mysql",
+      "value": "MySQL",
+      "id": "7afe"
+    },
+    {
+      "key": "mongodb",
+      "value": "MongoDB",
+      "id": "1737"
+    }
+  ],
+  "jobs": [
+    {
+      "id": "job_001",
+      "idCompany": "company_001",
+      "name": "Senior Full-stack Developer",
+      "tags": [
+        "javascript",
+        "nodejs",
+        "reactjs",
+        "mongodb"
+      ],
+      "salary": "25,000,000 - 40,000,000 VNĐ",
+      "description": "Phát triển ứng dụng web full-stack sử dụng công nghệ hiện đại",
+      "status": false,
+      "city": [
+        "hanoi",
+        "hcmc"
+      ],
+      "createdAt": "2024-01-15T09:30:00Z",
+      "updatedAt": "09-08-2025 10:00:51"
+    },
+    {
+      "id": "job_002",
+      "idCompany": "company_001",
+      "name": "Mobile App Developer (React Native)",
+      "tags": [
+        "javascript",
+        "reactjs"
+      ],
+      "salary": "20,000,000 - 35,000,000 VNĐ",
+      "description": "Phát triển ứng dụng di động đa nền tảng",
+      "status": true,
+      "city": [
+        "danang"
+      ],
+      "createdAt": "2024-01-18T10:00:00Z",
+      "updatedAt": "2024-01-22T16:30:00Z"
+    },
+    {
+      "id": "job_003",
+      "idCompany": "company_002",
+      "name": "Java Backend Developer",
+      "tags": [
+        "java",
+        "mysql"
+      ],
+      "salary": "18,000,000 - 30,000,000 VNĐ",
+      "description": "Phát triển hệ thống backend cho các ứng dụng doanh nghiệp",
+      "status": true,
+      "city": [
+        "hanoi"
+      ],
+      "createdAt": "2024-01-20T08:45:00Z",
+      "updatedAt": "2024-01-25T11:20:00Z"
+    },
+    {
+      "id": "job_004",
+      "idCompany": "company_002",
+      "name": "DevOps Engineer",
+      "tags": [
+        "python",
+        "nodejs"
+      ],
+      "salary": "22,000,000 - 38,000,000 VNĐ",
+      "description": "Quản lý hạ tầng và triển khai hệ thống tự động",
+      "status": true,
+      "city": [
+        "hcmc",
+        "danang"
+      ],
+      "createdAt": "2024-01-22T13:15:00Z",
+      "updatedAt": "2024-01-28T09:45:00Z"
+    },
+    {
+      "id": "job_005",
+      "idCompany": "company_003",
+      "name": "Frontend Developer (Angular)",
+      "tags": [
+        "javascript",
+        "angular"
+      ],
+      "salary": "15,000,000 - 25,000,000 VNĐ",
+      "description": "Phát triển giao diện người dùng cho các ứng dụng ngân hàng",
+      "status": true,
+      "city": [
+        "hcmc"
+      ],
+      "createdAt": "2024-01-25T07:30:00Z",
+      "updatedAt": "09-08-2025 09:30:08"
+    }
+  ],
+  "cvs": [
+    {
+      "id": "cv_001",
+      "idCompany": "company_001",
+      "idJob": "job_001",
+      "name": "Nguyễn Văn Minh",
+      "phone": "0912-345-678",
+      "email": "nguyenvanminh@gmail.com",
+      "description": "Senior Full-stack Developer với 5 năm kinh nghiệm",
+      "linkProject": "https://github.com/nguyenvanminh",
+      "city": "Ứng tuyển tại Hà Nội",
+      "statusRead": true,
+      "createdAt": "2024-01-16T10:30:00Z"
+    },
+    {
+      "id": "cv_002",
+      "idCompany": "company_001",
+      "idJob": "job_001",
+      "name": "Trần Thị Hương",
+      "phone": "0987-654-321",
+      "email": "tranthihuong@outlook.com",
+      "description": "Full-stack Developer với chuyên môn về React và Node.js",
+      "linkProject": "https://portfolio-huong.netlify.app",
+      "city": "Ứng tuyển tại TP.HCM",
+      "statusRead": true,
+      "createdAt": "2024-01-17T14:20:00Z"
+    },
+    {
+      "id": "cv_003",
+      "idCompany": "company_001",
+      "idJob": "job_002",
+      "name": "Lê Hoài Nam",
+      "phone": "0934-567-890",
+      "email": "lehoainam@gmail.com",
+      "description": "Mobile Developer chuyên React Native và Flutter",
+      "linkProject": "https://github.com/lehoainam/mobile-apps",
+      "city": "Ứng tuyển tại Đà Nẵng",
+      "statusRead": true,
+      "createdAt": "2024-01-19T09:15:00Z"
+    },
+    {
+      "id": "cv_004",
+      "idCompany": "company_002",
+      "idJob": "job_003",
+      "name": "Phạm Quang Dũng",
+      "phone": "0901-234-567",
+      "email": "phamquangdung@yahoo.com",
+      "description": "Java Developer với 4 năm kinh nghiệm phát triển enterprise applications",
+      "linkProject": "https://gitlab.com/phamquangdung",
+      "city": "Ứng tuyển tại Hà Nội",
+      "statusRead": true,
+      "createdAt": "2024-01-21T11:45:00Z"
+    },
+    {
+      "id": "cv_005",
+      "idCompany": "company_002",
+      "idJob": "job_004",
+      "name": "Vũ Thị Mai Anh",
+      "phone": "0978-123-456",
+      "email": "vuthimaianh@gmail.com",
+      "description": "DevOps Engineer với kinh nghiệm AWS, Docker, Kubernetes",
+      "linkProject": "https://github.com/vuthimaianh/devops-projects",
+      "city": "Ứng tuyển tại TP.HCM",
+      "statusRead": false,
+      "createdAt": "2024-01-23T16:00:00Z"
+    },
+    {
+      "id": "cv_006",
+      "idCompany": "company_002",
+      "idJob": "job_004",
+      "name": "Đặng Minh Tuấn",
+      "phone": "0945-678-901",
+      "email": "dangminhtuan@hotmail.com",
+      "description": "DevOps Engineer chuyên về CI/CD và monitoring systems",
+      "linkProject": "https://bitbucket.org/dangminhtuan",
+      "city": "Ứng tuyển tại Đà Nẵng",
+      "statusRead": true,
+      "createdAt": "2024-01-24T08:30:00Z"
+    },
+    {
+      "id": "cv_007",
+      "idCompany": "company_003",
+      "idJob": "job_005",
+      "name": "Hoàng Thị Lan",
+      "phone": "0932-345-678",
+      "email": "hoangthilan@gmail.com",
+      "description": "Frontend Developer chuyên Angular và TypeScript",
+      "linkProject": "https://hoangthilan.github.io/portfolio",
+      "city": "Ứng tuyển tại TP.HCM",
+      "statusRead": false,
+      "createdAt": "2024-01-26T13:20:00Z"
+    },
+    {
+      "id": "cv_008",
+      "idCompany": "company_001",
+      "idJob": "job_001",
+      "name": "Bùi Văn Hải",
+      "phone": "0967-890-123",
+      "email": "buivanhai@gmail.com",
+      "description": "Full-stack Developer với kinh nghiệm MERN stack",
+      "linkProject": "https://github.com/buivanhai/projects",
+      "city": "Ứng tuyển tại Hà Nội",
+      "statusRead": true,
+      "createdAt": "2024-01-27T10:10:00Z"
+    },
+    {
+      "id": "cv_009",
+      "idCompany": "company_003",
+      "idJob": "job_005",
+      "name": "Lý Thị Thu Hà",
+      "phone": "0954-123-789",
+      "email": "lythithuha@outlook.com",
+      "description": "Frontend Developer với 3 năm kinh nghiệm Angular và Vue.js",
+      "linkProject": "https://lythithuha.netlify.app",
+      "city": "Ứng tuyển tại TP.HCM",
+      "statusRead": false,
+      "createdAt": "2024-01-28T15:40:00Z"
+    },
+    {
+      "id": "cv_010",
+      "idCompany": "company_001",
+      "idJob": "job_002",
+      "name": "Trương Quang Minh",
+      "phone": "0923-456-789",
+      "email": "truongquangminh@gmail.com",
+      "description": "Mobile App Developer chuyên về React Native và iOS/Android native",
+      "linkProject": "https://github.com/truongquangminh/mobile-portfolio",
+      "city": "Ứng tuyển tại Đà Nẵng",
+      "statusRead": true,
+      "createdAt": "2024-01-29T12:25:00Z"
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+import { useEffect, useState } from "react";
+import { getCookie } from "../../helpers";
+import { getListJob } from "../../services/jobService";
+import { Button, Table, Tag, Tooltip } from "antd";
+import { Link } from "react-router-dom";
+import { EyeOutlined, EditOutlined } from '@ant-design/icons';
+import EditJob from "./EditJob";
+import DeleteJob from "./DeleteJob";
+function JobList(props) {
+    const { className = "" } = props;
+    const idCompany = getCookie("id");
+    const [jobs, setJobs] = useState([]);
+
+    const fetchApi = async () => {
+        const response = await getListJob(idCompany);
+        if (response) {
+            setJobs(response.reverse());
+        }
+    }
+    useEffect(() => {
+        fetchApi();
+    }, [])
+
+    const handleReload = () => {
+        fetchApi();
+    }
+
+    const columns = [
+        {
+            title: "Tên job",
+            dataIndex: "name",
+            key: "name"
+        },
+        {
+            title: "Tags",
+            dataIndex: "tags",
+            key: "tags",
+            render: (_, record) => (record.tags || []).map((item, index) => (
+                <Tag className="mb-5" color="blue" key={index}>
+                    {item}
+                </Tag>
+            ))
+        },
+        {
+            title: "Mức lương ($)",
+            dataIndex: "salary",
+            key: "salary"
+        },
+        {
+            title: "Thời gian",
+            key: "item",
+            render: (_, record) => (
+                <>
+                    <small>Ngày tạo : {record.createdAt}</small>
+                    <br />
+                    <small>Cập nhật:{record.updatedAt} </small>
+                </>
+            ),
+        },
+        {
+            title: "Trạng thái",
+            dataIndex: "status",
+            key: "status",
+            render: (_, record) => (
+                <>
+                    {record.status ? (
+                        <Tag color="green">Đang bật</Tag>
+                    ) : (
+                        <Tag color="red">Đang tắt</Tag>
+                    )}
+                </>
+            )
+        },
+        {
+            title: "Hành động",
+            key: "actions",
+            render: (_, record) => (
+                <>
+                    <Link to={`/detail-job/${record.id}`}>
+                        <Tooltip title="Xem chi tiết">
+                            <Button icon={<EyeOutlined />} className="ml-5"></Button>
+                        </Tooltip>
+                    </Link>
+                    <Tooltip>
+                        <EditJob record={record} onReload={handleReload} />
+                    </Tooltip>
+                    <Tooltip>
+                        <DeleteJob record={record} onReload={handleReload}/>
+                    </Tooltip>
+                </>
+            )
+        }
+    ]
+
+    return (
+        <>
+            <div className={className}>
+                <Table dataSource={jobs} columns={columns} rowKey="id" />
+            </div>
+        </>
+    )
+}
+
+export default JobList;
