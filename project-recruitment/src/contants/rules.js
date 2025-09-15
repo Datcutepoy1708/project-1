@@ -1,4 +1,4 @@
-import { message } from "antd";
+
 
 export const rules = [
     {

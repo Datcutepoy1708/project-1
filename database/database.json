@@ -41,6 +41,14 @@
       "quantityPeople": 18000,
       "description": "Ngân hàng thương mại cổ phần hàng đầu Việt Nam",
       "detail": "ACB là một trong những ngân hàng thương mại cổ phần hàng đầu Việt Nam với mạng lưới hơn 500 điểm giao dịch trên toàn quốc, phục vụ hơn 9 triệu khách hàng và có đội ngũ hơn 18,000 cán bộ nhân viên."
+    },
+    {
+      "id": "420d",
+      "companyName": "Công ty TNHH 10 Thành Viên",
+      "email": "tanlon@gmail.com",
+      "phone": "123456789",
+      "password": "23456",
+      "token": "aWnOh1yrUFYA0OoMyzil"
     }
   ],
   "city": [
@@ -125,13 +133,13 @@
       ],
       "salary": "25,000,000 - 40,000,000 VNĐ",
       "description": "Phát triển ứng dụng web full-stack sử dụng công nghệ hiện đại",
-      "status": false,
+      "status": true,
       "city": [
         "hanoi",
         "hcmc"
       ],
       "createdAt": "2024-01-15T09:30:00Z",
-      "updatedAt": "09-08-2025 10:00:51"
+      "updatedAt": "Tue Aug 12 2025 10:00:50 GMT+0700 (Indochina Time)-08-2025 10:00:50"
     },
     {
       "id": "job_002",
@@ -201,6 +209,38 @@
       ],
       "createdAt": "2024-01-25T07:30:00Z",
       "updatedAt": "09-08-2025 09:30:08"
+    },
+    {
+      "id": "b348",
+      "name": "Làm về SQL",
+      "tags": [
+        "JavaScript",
+        "Java",
+        "Python"
+      ],
+      "salary": "25,000,000 - 40,000,000 VNĐ",
+      "city": [
+        "Đà Nẵng"
+      ],
+      "description": "tụt quần là oke",
+      "status": true,
+      "idCompany": "company_001",
+      "createdAt": "Tue Aug 12 2025 10:03:04 GMT+0700 (Indochina Time)-08-2025 10:03:04"
+    },
+    {
+      "id": "df88",
+      "name": "phò",
+      "tags": [
+        "Python"
+      ],
+      "salary": "15,000,000 - 25,000,000 VNĐ",
+      "city": [
+        "Hà Nội"
+      ],
+      "description": "làm việc về đêm ",
+      "status": true,
+      "idCompany": "420d",
+      "createdAt": "Tue Aug 12 2025 10:04:55 GMT+0700 (Indochina Time)-08-2025 10:04:55"
     }
   ],
   "cvs": [
